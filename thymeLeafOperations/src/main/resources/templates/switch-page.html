@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<h2>Thymeleaf Switch Case Example</h2>
+    <p th:switch="${modelDay}">
+        <span th:case="'Monday'">It's Monday, start of the week!</span>
+        <span th:case="'Friday'">It's Friday, weekend is coming!</span>
+        <span th:case="'Sunday'">Relax, it's Sunday!</span>
+        <span th:case="*">It's a regular weekday.</span>
+    </p>
+</body>
+</html>

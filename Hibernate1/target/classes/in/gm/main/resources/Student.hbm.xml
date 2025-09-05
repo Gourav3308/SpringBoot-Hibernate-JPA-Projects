@@ -1,0 +1,17 @@
+<!DOCTYPE hibernate-mapping PUBLIC  
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"  
+    "http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">  
+
+<hibernate-mapping>
+
+<class name="in.gm.main.beans.Student" table="std_details">
+
+<id name="id" column="std_id"/>
+
+<property name="name" column="std_name"/>
+<property name="rollno" column="std_rollno"/>
+<property name="marks" column="std_marks"/>
+
+</class>
+
+</hibernate-mapping> 

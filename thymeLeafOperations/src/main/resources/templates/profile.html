@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<html xmlns:th="http://www.thymeleaf.org">
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+<h2>Thymeleaf IF Example</h2>
+    <p th:if="${modelIsAdmin}">
+        Welcome Admin!
+    </p>
+    <p th:unless="${modelIsAdmin}">
+        You are not an admin.
+    </p>
+    
+</body>
+</html>
